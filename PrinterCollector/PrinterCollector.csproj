@@ -26,4 +26,11 @@
     <EmbeddedResource Include="7z.dll" LogicalName="bundled/7z.dll" Condition="Exists('7z.dll') And '$(PublishSingleFile)' == 'true'" />
   </ItemGroup>
 
+  <!-- Publish 1 file mà thiếu file công cụ thì báo lỗi, không im lặng tạo exe thiếu. -->
+  <Target Name="CheckBundledTools" BeforeTargets="BeforeBuild" Condition="'$(PublishSingleFile)' == 'true'">
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)\SumatraPDF.exe')" Text="Thiếu SumatraPDF.exe cạnh PrinterCollector.csproj (cần nhúng vào exe)." />
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)\7z.exe')" Text="Thiếu 7z.exe cạnh PrinterCollector.csproj (cần nhúng vào exe)." />
+    <Error Condition="!Exists('$(MSBuildProjectDirectory)\7z.dll')" Text="Thiếu 7z.dll cạnh PrinterCollector.csproj (cần nhúng vào exe)." />
+  </Target>
+
 </Project>
