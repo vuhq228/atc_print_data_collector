@@ -10,12 +10,20 @@
     <AssemblyName>PrinterCollector</AssemblyName>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>app.ico</ApplicationIcon>
+    <DebugType>none</DebugType>
   </PropertyGroup>
 
   <ItemGroup>
     <None Update="7z.exe"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
     <None Update="7z.dll"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
     <None Update="SumatraPDF.exe"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+  </ItemGroup>
+
+  <!-- Bản 1 file exe: nhúng 3 file đi kèm làm resource (chỉ khi file có mặt), xem README mục "Đóng gói 1 file exe". -->
+  <ItemGroup>
+    <EmbeddedResource Include="SumatraPDF.exe" LogicalName="bundled/SumatraPDF.exe" Condition="Exists('SumatraPDF.exe') And '$(PublishSingleFile)' == 'true'" />
+    <EmbeddedResource Include="7z.exe" LogicalName="bundled/7z.exe" Condition="Exists('7z.exe') And '$(PublishSingleFile)' == 'true'" />
+    <EmbeddedResource Include="7z.dll" LogicalName="bundled/7z.dll" Condition="Exists('7z.dll') And '$(PublishSingleFile)' == 'true'" />
   </ItemGroup>
 
 </Project>

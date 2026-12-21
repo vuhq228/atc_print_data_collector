@@ -14,8 +14,8 @@ record InfEntry(string Model, string Manufacturer, string Arch, string InfPath, 
 // Gọi 7z.exe (cạnh app, cần cả 7z.dll).
 static class SevenZip
 {
-    static string Exe => Path.Combine(AppContext.BaseDirectory, "7z.exe");
-    public static bool Available => File.Exists(Exe) && File.Exists(Path.Combine(AppContext.BaseDirectory, "7z.dll"));
+    static string Exe => Bundled.Find("7z.exe");
+    public static bool Available => File.Exists(Exe) && File.Exists(Bundled.Find("7z.dll"));
 
     public static async Task<(int Exit, string Out)> RunAsync(IEnumerable<string> args, CancellationToken ct)
     {

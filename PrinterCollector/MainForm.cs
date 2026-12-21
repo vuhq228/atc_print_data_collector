@@ -17,9 +17,13 @@ public class MainForm : Form
         var tab2 = new TabPage("2 · Cài máy in") { Padding = new Padding(8) };
         tab2.Controls.Add(new InstallTab { Dock = DockStyle.Fill });
 
+        var tab3 = new TabPage("3 · Gỡ máy in") { Padding = new Padding(8) };
+        tab3.Controls.Add(new RemoveTab { Dock = DockStyle.Fill });
+
         var tabs = new TabControl { Dock = DockStyle.Fill, Padding = new Point(16, 6) };
         tabs.TabPages.Add(tab1);
         tabs.TabPages.Add(tab2);
+        tabs.TabPages.Add(tab3);
 
         var status = new StatusStrip();
         status.Items.Add(new ToolStripStatusLabel("Sẵn sàng") { Spring = true, TextAlign = ContentAlignment.MiddleLeft });

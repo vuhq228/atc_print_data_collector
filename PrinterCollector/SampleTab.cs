@@ -383,7 +383,7 @@ public class SampleTab : UserControl
         var selected = lvPrinters.CheckedItems.Cast<ListViewItem>().Select(i => (PrinterInfo)i.Tag!).ToList();
         var dirA = txtA.Text.Trim();
         var dirB = txtB.Text.Trim();
-        var sumatra = Path.Combine(AppContext.BaseDirectory, "SumatraPDF.exe");
+        var sumatra = Bundled.Find("SumatraPDF.exe");
 
         if (selected.Count == 0) { MessageBox.Show("Chưa chọn máy in nào.", "In mẫu"); return; }
         if (!Directory.Exists(dirA)) { MessageBox.Show("Thư mục PDF mẫu (A) không tồn tại.", "In mẫu"); return; }
@@ -507,7 +507,7 @@ public class SampleTab : UserControl
         var selected = lvPrinters.CheckedItems.Cast<ListViewItem>().Select(i => (PrinterInfo)i.Tag!).ToList();
         var dirA = txtA.Text.Trim();
         var dirB = txtB.Text.Trim();
-        var sumatra = Path.Combine(AppContext.BaseDirectory, "SumatraPDF.exe");
+        var sumatra = Bundled.Find("SumatraPDF.exe");
 
         if (selected.Count == 0) { MessageBox.Show("Chưa chọn máy in nào.", "Bắt gói tin"); return; }
         if (!Directory.Exists(dirA)) { MessageBox.Show("Thư mục PDF mẫu (A) không tồn tại.", "Bắt gói tin"); return; }
