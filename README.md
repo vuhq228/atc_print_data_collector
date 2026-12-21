@@ -42,6 +42,8 @@ Máy in ảo (Print to PDF, XPS, OneNote, WSD, IPP Class Driver...) bị xám v�
 
 ### Tab 2 · Cài máy in
 
+![Tab Cài máy in](docs/images/tab2-cai-may-in.png)
+
 1. Chọn **Thư mục chứa driver (C)**, bật các tuỳ chọn quét thư mục con / mở `.zip` `.rar` / mở `.exe` tự giải nén, bấm **Quét**.
 2. Lọc theo tên hoặc hãng, tick các model cần cài (chỉ hiện model hợp kiến trúc máy đang chạy).
 3. Bấm **Cài N máy in đã chọn**. Với mỗi model app chạy `pnputil /add-driver <inf> /install`, `Add-PrinterDriver`, tạo cổng file `C:\PrnCapture\<model>.prn` và `Add-Printer`.
