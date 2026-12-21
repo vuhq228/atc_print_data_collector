@@ -31,6 +31,10 @@ dotnet build -c Release
 
 ![Tab In mẫu](docs/images/tab1-in-mau.png)
 
+Chế độ **Gói tin USB** (có tick `.usbout.bin`, khổ giấy, trạng thái USBPcap):
+
+![Tab In mẫu, chế độ Gói tin USB](docs/images/tab1-goi-tin-usb.png)
+
 1. Chọn **Thư mục PDF mẫu (A)** và **Thư mục kết quả (B)**.
 2. Bấm **Làm mới** để nạp danh sách máy in, tick các máy in cần thu.
 3. Chọn **Chế độ thu**:
