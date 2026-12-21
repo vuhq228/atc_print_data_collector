@@ -29,6 +29,8 @@ dotnet build -c Release
 
 ### Tab 1 · In mẫu
 
+![Tab In mẫu](docs/images/tab1-in-mau.png)
+
 1. Chọn **Thư mục PDF mẫu (A)** và **Thư mục kết quả (B)**.
 2. Bấm **Làm mới** để nạp danh sách máy in, tick các máy in cần thu.
 3. Chọn **Chế độ thu**:
