@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+# Công cụ ngoài, tự tải về đặt cạnh csproj (xem README)
+PrinterCollector/SumatraPDF.exe
+PrinterCollector/7z.exe
+PrinterCollector/7z.dll
+PrinterCollector/7-zip.dll
