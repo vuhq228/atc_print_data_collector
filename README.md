@@ -5,7 +5,7 @@
 1. **In mẫu**: in lần lượt các file PDF mẫu (thư mục A) tới từng máy in được tick, lưu kết quả vào thư mục B theo tên máy in.
 2. **Cài máy in**: quét thư mục driver (gồm thư mục con, `.zip`, `.rar`, `.exe` tự giải nén) để tìm file `.inf` máy in, rồi cài hàng loạt với cổng file.
 
-> Trạng thái: các bước In mẫu (cổng file), Quét inf và Cài máy in đã được thử trên máy thật. Chế độ **Gói tin USB** (USBPcap), icon và màu nút ATC mới viết, **chưa build/kiểm chứng**. Tab **Gỡ máy in** mới có mockup, chưa code. Chi tiết xem `docs/DESIGN.md`.
+> Trạng thái: In mẫu (cổng file), Quét inf, Cài máy in, icon và màu nút ATC đã build và chạy đúng trên máy thật. Chế độ **Gói tin USB** (USBPcap) đã build nhưng **chưa kiểm chứng với máy in thật**. Tab **Gỡ máy in** mới có mockup, chưa code. Chi tiết xem `docs/DESIGN.md`.
 
 ## Yêu cầu
 
