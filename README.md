@@ -89,6 +89,17 @@ Máy in ảo (Print to PDF, XPS, OneNote, WSD, IPP Class Driver...) bị xám v�
 | `RemoveTab.cs` | Tab 3: gỡ máy in, cổng file, driver |
 | `Bundled.cs` | Tìm/giải 3 file công cụ nhúng trong bản 1 file exe |
 
+## Bộ dữ liệu phụ: test máy in phun màu
+
+[`test-data/inkjet-color/`](test-data/inkjet-color/) gồm 35 file PDF để bắt gói USB (USBPcap), phục vụ giải mã ngôn ngữ in của máy in phun màu:
+
+- `A4/`: khung và toạ độ, kênh mực và màu, đường nét và nén, chữ, nhiều trang, ảnh.
+- `A5/`, `Letter/`, `4x6/`: xác định mã khổ giấy.
+- [`HUONG_DAN.md`](test-data/inkjet-color/HUONG_DAN.md): thiết lập driver, lệnh bắt gói, thứ tự in.
+- `manifest.csv`: nội dung và mục đích từng file.
+
+Bộ này chưa in thử trên máy thật. Khi bắt gói, làm theo `HUONG_DAN.md` (cần `-s` lớn cho USBPcapCMD và `noscale` cho SumatraPDF); chế độ Gói tin USB của app hiện chưa truyền hai tuỳ chọn này.
+
 ## Giới hạn đã biết
 
 - Canon CAPT (LBP2900, LBP6200...) không ghi được dữ liệu trang qua cổng file; dùng chế độ Gói tin USB.
