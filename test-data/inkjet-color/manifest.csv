@@ -1,0 +1,36 @@
+﻿thu_muc,file,so_trang,noi_dung_khong_dau,muc_dich
+A4,01_blank.pdf,1,Trang trang,Header/footer toi thieu
+A4,02_dot_x20_y20.pdf,1,"1 o den 2x2mm tai (20,20)",Diem goc
+A4,03_dot_x120_y20.pdf,1,O den doi X +100mm,Truong toa do X
+A4,04_dot_x20_y170.pdf,1,O den doi Y +150mm,Buoc nhay Y
+A4,05_geometry.pdf,1,"Moc 4 goc (5mm), khung 15mm, chu thap giua","Le, ti le, kho giay"
+A4,10_block_K.pdf,1,"Khoi 50x50mm mau K tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,11_block_C.pdf,1,"Khoi 50x50mm mau C tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,12_block_M.pdf,1,"Khoi 50x50mm mau M tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,13_block_Y.pdf,1,"Khoi 50x50mm mau Y tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,14_block_R.pdf,1,"Khoi 50x50mm mau R tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,15_block_G.pdf,1,"Khoi 50x50mm mau G tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,16_block_B.pdf,1,"Khoi 50x50mm mau B tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,17_block_gray50.pdf,1,"Khoi 50x50mm mau gray50 tai (40,40)",Kenh muc: diff giua cac file 10-17
+A4,18_patches_KCMYRGB.pdf,1,"2 hang o mau, hang 2 dao thu tu","Thu tu kenh, lech dau phun"
+A4,19_ramp_CMYK.pdf,1,Thang 10..100% moi kenh,"Co giot, muc bit, halftone"
+A4,20_gray_21step.pdf,1,21 muc xam 0..100% (R=G=B),Xam dung K hay CMY
+A4,21_rgb_cube_216.pdf,1,"216 o RGB 6x6x6, thu tu R,G,B",Anh xa mau (LUT)
+A4,30_hlines.pdf,1,Net ngang 0.042..1.36mm,"Do phan giai doc, xen ke dau phun"
+A4,31_vlines.pdf,1,Net doc 0.042..1.36mm,"Do phan giai ngang, dong goi bit"
+A4,32_diagonal.pdf,1,Duong cheo 45 do,"Ranh gioi band, huong quet"
+A4,33_width_steps.pdf,1,10 thanh rong 10..100mm,Truong do dai dong
+A4,34_checker_600dpi.pdf,1,"Ban co o 1,2,4,8 px @600dpi, 1x1 inch","Nen, dong goi pixel"
+A4,35_noise_color.pdf,1,Nhieu mau 2x2 inch @300dpi (seed 1234),"Du lieu khong nen duoc, transfer lon"
+A4,36_stripes_CMYK.pdf,1,"Soc doc va ngang 1mm K,C,M,Y lap","Kieu RLE, thu tu plane"
+A4,40_color_top_black_bottom.pdf,1,"Khoi do tren, khoi den duoi","Chuyen che do mau/den, bo qua vung trang"
+A4,41_text_color.pdf,1,Chu mau co 28pt va 8pt,Duong in chu
+A4,42_three_pages.pdf,3,"3 trang: 1-cyan, 2-magenta, 3-yellow","Ngat trang, lap header trang"
+A4,50_photo_full.pdf,1,Anh mau tong hop 170mm rong,Dung luong that
+A4,51_borderless_tint.pdf,1,Phu kin trang mau nhat (chi in khi bat Borderless),"Tham so khong le, tran le"
+A5,60_geometry_a5.pdf,1,"Nhu 05, kho A5","Ma kho giay, be rong dong"
+A5,61_block_R_a5.pdf,1,"Khoi do 30x30mm tai (30,30), kho A5",So sanh giua cac kho
+Letter,60_geometry_letter.pdf,1,"Nhu 05, kho Letter","Ma kho giay, be rong dong"
+Letter,61_block_R_letter.pdf,1,"Khoi do 30x30mm tai (30,30), kho Letter",So sanh giua cac kho
+4x6,60_geometry_4x6.pdf,1,"Nhu 05, kho 4x6","Ma kho giay, be rong dong"
+4x6,61_block_R_4x6.pdf,1,"Khoi do 30x30mm tai (30,30), kho 4x6",So sanh giua cac kho
