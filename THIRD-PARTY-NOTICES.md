@@ -18,7 +18,7 @@ App chạy các chương trình này như **tiến trình riêng** (không liên
 - Giấy phép: GNU LGPL, kèm hạn chế unRAR đối với mã giải nén RAR (không được dùng mã đó để tạo lại thuật toán nén RAR).
 - Bản đã thử: 26.05 (64-bit).
 - Mã nguồn và giấy phép: https://www.7-zip.org/ và https://github.com/ip7z/7zip
-- Bản quyền: Igor Pavlov.
+- Bản quyền: Igor Pavlov. Văn bản giấy phép gốc đi kèm: [`licenses/7-Zip-License.txt`](licenses/7-Zip-License.txt) (bản 7-Zip 26.05; 7z.dll gồm LGPL, LGPL kèm hạn chế unRAR, BSD 3-clause và BSD 2-clause).
 
 ## USBPcap (không kèm, chỉ gọi nếu máy đã cài)
 
@@ -28,4 +28,7 @@ App chạy các chương trình này như **tiến trình riêng** (không liên
 
 ## Văn bản giấy phép đầy đủ
 
-Văn bản giấy phép đầy đủ nằm trong mã nguồn của từng dự án ở các liên kết trên. Khi phát hành file exe có nhúng SumatraPDF và 7-Zip, hãy kèm thêm các tệp giấy phép gốc của hai dự án (ví dụ `License.txt` trong thư mục cài 7-Zip) cạnh file exe.
+- 7-Zip: có trong `licenses/7-Zip-License.txt`.
+- SumatraPDF: chưa kèm bản sao; xem tệp `COPYING` trong kho mã nguồn https://github.com/sumatrapdfreader/sumatrapdf (sẽ bổ sung vào `licenses/` khi có).
+
+Khi phát hành file exe có nhúng SumatraPDF và 7-Zip, hãy kèm thư mục `licenses/` cạnh file exe.
